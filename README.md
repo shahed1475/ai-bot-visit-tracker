@@ -2,6 +2,12 @@
 
 See which AI crawlers read your website, why they came, and which pages they took.
 
+**Live demo:** https://ai-bot-tracker.abdullah-al-fahad.workers.dev
+
+![AI Bot Visit Tracker dashboard](demo.png)
+
+Built by [PopupGenix](https://popupgenix.com/?utm_source=github&utm_medium=ai-bot-tracker), a custom software and AI studio.
+
 - **Dashboard** on Cloudflare (Workers + D1): visits over time, who is visiting, what they read, when they come, live feed, CSV/JSON export, light and dark mode.
 - **Works on your phone.** Mobile-first layout, bottom tab bar, and installable as an app from your home screen (PWA). See [`docs/MOBILE.md`](docs/MOBILE.md).
 - **Purpose, not guesswork.** OpenAI, Anthropic and Perplexity declare why they crawl in the user agent, so every visit is classified as `training`, `indexing` (search) or `retrieval` (a person asked an assistant).
