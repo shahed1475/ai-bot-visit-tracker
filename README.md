@@ -2,7 +2,7 @@
 
 See which AI crawlers read your website, why they came, and which pages they took.
 
-**Live demo:** https://ai-bot-tracker.abdullah-al-fahad.workers.dev
+**Live:** https://aibots.popupgenix.com
 
 ![AI Bot Visit Tracker dashboard](demo.png)
 
