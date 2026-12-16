@@ -2,6 +2,10 @@
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "ai-bot-tracker",
   "main": "src/index.ts",
+  // aibots.popupgenix.com was attached in the dashboard on 2026-12-17. Keeping it here
+  // stops a later `wrangler deploy` from detaching it. workers.dev stays on so old links work.
+  "routes": [{ "pattern": "aibots.popupgenix.com", "custom_domain": true }],
+  "workers_dev": true,
   "compatibility_date": "2026-11-13",
   "assets": {
     "directory": "./public",
